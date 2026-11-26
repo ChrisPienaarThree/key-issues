@@ -1,0 +1,13 @@
+{
+  "name": "key-issues",
+  "owner": {
+    "name": "Chris Pienaar"
+  },
+  "plugins": [
+    {
+      "name": "key-issues",
+      "source": "./"
+    }
+  ],
+  "description": "Claude Code mod: a side pane listing the key issues in a conversation that you should not miss."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "key-issues",
+  "version": "0.1.0",
+  "description": "Claude flags issues you must not miss (decisions, risks, unverified facts, deadlines, skipped steps) into a side pane",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "Chris Pienaar"
+  }
+}
